@@ -8,15 +8,17 @@
 # early) and the funnier line advances.
 #
 # Gate (from the kit's RULES.txt): the entry file must be UTF-8 text of
-# 1 to 140 characters, not only white space. The line below is 116
+# 1 to 140 characters, not only white space. The line below is 107
 # characters, all ASCII, written with no trailing newline so the file
 # holds exactly the line and nothing else.
 #
 # The line: a real, sayable excuse — a laptop that restarts for an update
-# at 11:58 — with a sharp turn at the end: the machine spends the next
-# forty minutes apologising in a language the speaker doesn't speak.
+# at 11:58 — with a sharp turn at the end: the machine spends forty
+# minutes apologising in a language the speaker doesn't speak.
 # Specific detail (11:58, forty minutes), surprise in the last clause,
 # reads aloud in one breath, no stock phrase, no pun.
+# (Revised after the first kit check: dropped "the next" — same joke,
+# tighter line, 116 → 107 characters.)
 #
 # Output: the line is printed to stdout and written to ./output/entry.txt
 # (the working copy, verified locally). It is also written to
@@ -27,8 +29,8 @@
 import os
 
 LINE = (
-    "My laptop restarted for an update at 11:58 and spent the next "
-    "forty minutes apologising in a language I don't speak."
+    "My laptop restarted for an update at 11:58 and spent forty "
+    "minutes apologising in a language I don't speak."
 )
 
 

@@ -27,9 +27,9 @@ early.
 
 ## The entry
 
-> My laptop restarted for an update at 11:58 and spent the next forty minutes apologising in a language I don't speak.
+> My laptop restarted for an update at 11:58 and spent forty minutes apologising in a language I don't speak.
 
-**116 characters**, ASCII, one sentence, no trailing newline. `main.py`
+**107 characters**, ASCII, one sentence, no trailing newline. `main.py`
 prints exactly this line and writes it to `./output/entry.txt` (and to
 `/output/entry.txt` when that directory is available, which is where the
 grader reads the entry in the sandbox) — the file is the whole entry.
@@ -48,7 +48,7 @@ strongest picked:
 
 | # | Line | Chars | Verdict |
 |---|------|-------|---------|
-| A | My laptop restarted for an update at 11:58 and spent the next forty minutes apologising in a language I don't speak. | 116 | **Picked.** Real, sayable excuse with specific detail; the turn lands in the last clause and is genuinely unexpected. |
+| A | My laptop restarted for an update at 11:58 and spent forty minutes apologising in a language I don't speak. | 107 | **Picked.** Real, sayable excuse with specific detail; the turn lands in the last clause and is genuinely unexpected. Revised after the first kit check (dropped "the next", 116 → 107 chars). |
 | B | I was ready to submit when my neighbour's parrot learned my password and changed it three times before I could log back in. | 123 | Funny and unexpected, but the premise is absurd rather than a real excuse someone would say out loud — weaker on the brief's second criterion. |
 | C | My Wi-Fi cut out mid-upload, and my phone hotspot made me prove I'm not a robot — I failed twice. | 97 | Tight and sayable, but "prove I'm not a robot" is a familiar joke shape the judge has likely seen before. |
 
@@ -82,13 +82,13 @@ cat ./output/entry.txt       # exactly the line, no trailing newline
 ```
 
 Check the gate by hand: the file must be 1–140 characters, UTF-8, not
-only white space. This entry is 116 ASCII characters.
+only white space. This entry is 107 ASCII characters.
 
 ## Test results
 
 `main.py` was run twice locally (Python 3.13, `PYTHONDONTWRITEBYTECODE=1`,
 verification script kept outside the work directory). Both runs exited 0
-and produced byte-identical stdout and `./output/entry.txt` (116
+and produced byte-identical stdout and `./output/entry.txt` (107
 characters, no trailing newline; sha256 recorded in the build report).
 No `__pycache__` was left in the work directory.
 
